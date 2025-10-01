@@ -1,0 +1,86 @@
+<link rel="stylesheet" href="style-catalogo.css">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="topnav">
+    <a href="Inicio.html">Inicio</a>
+    <a href="catalogo.html">Catálogo</a>
+  
+    <a href="Carro de compras.html" class="right cart-icon">🛒 Carrito</a>
+  
+    <a href="index.html" class="right">Login</a> 
+
+    <form class="search-form">
+        <input type="text" placeholder="Buscar......">
+   </form>
+  </nav>
+
+  <main class="content-wrapper">
+    <aside class="sidebar-filtros">
+    <h3>Filtrar Productos</h3>
+
+    <!-- Filtro por palabras clave -->
+    <div class="filtro-grupo">
+        <label for="keywords">Palabras clave</label>
+        <input type="text" id="keywords" placeholder="Ej: teclado, monitor, mouse">
+        <button type="submit" class="btn-buscar">Buscar</button>
+    </div>
+
+    <!-- Filtro por tipo de producto -->
+    <div class="filtro-grupo">
+        <h4>Productos</h4>
+        <input type="checkbox" id="teclado">
+        <label for="teclado">Hogar</label><br>
+
+        <input type="checkbox" id="monitor">
+        <label for="monitor">Tecnologia</label><br>
+
+        <input type="checkbox" id="mouse">
+        <label for="mouse">Polerones</label><br>
+
+        <input type="checkbox" id="audifonos">
+        <label for="audifonos">Juguetes</label><br>
+    </div>
+</aside>
+
+    <section class="lista-productos">
+    
+            <div class="tarjeta-producto">
+            <h4>Teclado Mecánico RGB</h4>
+            <p class="precio">$89.99</p>
+            <a href="#" class="btn-carrito">Agregar al Carrito</a>
+        </div>
+
+        <div class="tarjeta-producto">
+            <h4>Monitor Curvo 27"</h4>
+            <p class="precio">$249.00</p>
+            <a href="#" class="btn-carrito">Agregar al Carrito</a>
+        </div>
+
+        <div class="tarjeta-producto">
+            <h4>Mouse Inalámbrico Ergonómico</h4>
+            <p class="precio">$35.50</p>
+            <a href="#" class="btn-carrito">Agregar al Carrito</a>
+        </div>
+        
+</section>
+</main> 
+<div class="paginacion">
+    <a href="#">&laquo;</a>  
+    <a href="#" class="active">1</a>
+    <a href="#">2</a>
+    <a href="#">3</a>
+    <a href="#">4</a>
+    <a href="#">5</a>
+    <a href="#">&raquo;</a>  
+</div>
+
+</body>
+</html>

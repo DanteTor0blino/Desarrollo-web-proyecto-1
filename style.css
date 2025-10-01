@@ -1,0 +1,75 @@
+@import url("http://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f4f4f4;
+}
+
+.btn-crear {
+    background:#4CAF50;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight:600;
+    transition: 0.3s;
+}
+.wrapper form {
+    /* (Mantenemos los estilos de ancho, fondo y sombra) */
+    width: 420px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* === PROPIEDADES CLAVE PARA LA COLUMNA === */
+
+    align-items: center; /* 3. Centra horizontalmente los elementos hijos */
+}
+.btn-registro {
+    width: 100%;
+    background: #007BFF;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-registro:hover {
+    background: #0056b3;
+}
+
+.input-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: left; 
+}
+
+.input-box label {
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+
